@@ -1,6 +1,6 @@
 Privacy Policy for LAST Calculator
 
-Last updated: August 19, 2026
+Last updated: December 30, 2026
 
 1. Overview
 LAST Calculator ("we", "our", or "us") is designed to respect and protect user privacy. LAST Calculator is a local anaesthetic dosage calculator intended solely as a clinical decision-support reference tool.
@@ -21,5 +21,8 @@ Contact Email: lastcalculator@gmail.com
 5. App Permissions
 LAST Calculator does not require or request access to device permissions such as location, contacts, photos, microphone, camera, or network state.
 
-6. Changes to This Privacy Policy
+6. Donations
+The app has an optional link to Ko-fi. If you donate, Ko-fi and its payment provider handle the payment under their own privacy policies. We may receive your name, email address and message, and use them only to thank you, reply and keep accounts. We never see your card details.
+
+7. Changes to This Privacy Policy
 We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.
