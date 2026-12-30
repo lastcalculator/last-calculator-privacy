@@ -12,7 +12,7 @@ LAST Calculator does not collect, store, transmit, or share any personal data or
 Because the app does not collect or process any user data, no user data is ever stored by us on any local or cloud database.
 
 4. Data Deletion Requests
-Because LAST Calculator does not collect, process, or store any user data, there is no user data to modify or delete.
+Because LAST Calculator does not collect, process, or store any user data, there is no user data to modify or delete. This doesn't apply to donations (see section 6). To ask us to delete your donation details, email us at the address below.
 
 If you have any questions or concerns regarding this policy, or if you wish to confirm that no data associated with your account exists, you may submit an inquiry to us at:
 
